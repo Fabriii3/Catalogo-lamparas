@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+    <title>HR | Catálogo de productos</title>
+
+    <meta
+        name="description"
+        content="Catálogo HR de lámparas"
+    >
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script defer ="js/script.js"></script>
+</head>
+
+<body>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="eyebrow">Catálogo HR ·</div>
+
+            <h1>Iluminación automotriz, simple de encontrar.</h1>
+
+            <p class="lead">
+                Explorá el catálogo, filtrá por línea y consultá el producto
+                que necesitás.
+            </p>
+        </div>
+    </header>
+
+
+    <div class="toolbar">
+        <div class="wrap tools">
+
+            <div class="search">
+                <input
+                    id="q"
+                    placeholder="Buscar H7, H4, Remplazo Xenon , 24V…"
+                >
+            </div>
+
+            <select class="select" id="filter">
+                <option value="">Todas</option>
+                <option>12V</option>
+                <option>24V</option>
+                <option>Remplazo Xenon</option>
+                <option>Mega</option>
+            </select>
+
+            <div class="count" id="count"></div>
+
+        </div>
+    </div>
+
+
+    <main class="wrap">
+        <section class="grid" id="grid"></section>
+    </main>
+
+
+    <div
+        class="overlay"
+        id="overlay"
+        onclick="closeCart()"
+    ></div>
+
+
+    <aside class="cart-panel" id="cartPanel">
+
+        <div class="cart-head">
+            <h3>Tu pedido</h3>
+
+            <button
+                class="close-cart"
+                onclick="closeCart()"
+            >
+                ×
+            </button>
+        </div>
+
+
+        <div
+            class="cart-items"
+            id="cartItems"
+        ></div>
+
+
+        <div class="cart-foot">
+
+            <div class="cart-total">
+                <span>Total</span>
+                <span id="cartTotal">$0</span>
+            </div>
+
+            <button
+                class="whatsapp-btn"
+                id="whatsappBtn"
+                onclick="sendWhatsApp()"
+            >
+                Confirmar pedido por WhatsApp
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <button
+        class="cart-fab"
+        onclick="openCart()"
+    >
+        🛒 Carrito
+
+        <span id="cartCount">0</span>
+    </button>
+
+
+    <footer>
+        <div class="wrap">
+
+            HR · Catálogo digital - Derechos reservados © Crovara Inyeccion 
+
+            <div class="note">
+                La compatibilidad depende del vehículo y la aplicación.
+                Confirmar antes de comprar.
+            </div>
+
+        </div>
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
